@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio – About</title>
+  <link href="https://jsdelivr.net" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">AbhiChandu</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Dark Page Header Banner -->
+  <header class="bg-dark text-white py-5 border-top border-secondary">
+    <div class="container">
+      <h1 class="display-5 fw-bold mb-0">About Me</h1>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <!-- Top Profile & Bio Section -->
+      <div class="row align-items-center mb-5">
+        <div class="col-md-4 text-center mb-4 mb-md-0">
+          <img src="images/profile.jpg" alt="Portrait of Abhi Chandu" class="rounded-circle shadow mb-3" style="width: 170px; height: 170px; object-fit: cover;">
+          <h4 class="fw-bold mb-1">Abhi Chandu</h4>
+          <p class="text-muted mb-0">IS202: System Analysis Methods Student</p>
+        </div>
+
+        <div class="col-md-8">
+          <h2 class="fw-bold mb-3">Hello!</h2>
+          <p>I am a student enrolled in the <strong>IS202: System Analysis Methods</strong> course at UMBC. Through this course, I served as a <strong>Systems Analyst</strong> on the <em>Campus Student Job System (CSJS)</em> project, gaining hands-on experience analyzing business problems, designing system solutions, modeling relational databases, and communicating technical ideas clearly.</p>
+          <p>This portfolio demonstrates the skills and projects I have completed throughout the semester, including SDLC workflows, Docker containerization, wireframing, UI/UX design, and Git/GitHub collaboration.</p>
+          <ul class="list-unstyled mt-3 mb-4">
+            <li class="mb-1"><strong>University:</strong> UMBC</li>
+            <li class="mb-1"><strong>Major:</strong> Business Technology Administration</li>
+            <li class="mb-1"><strong>Course:</strong> IS202: System Analysis Methods</li>
+            <li class="mb-1"><strong>Year:</strong> 2026</li>
+          </ul>
+          <a href="wireframes.pdf" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm">View Site Wireframes (PDF)</a>
+        </div>
+      </div>
+
+      <hr class="my-5">
+
+      <!-- My Skills Section with Progress Bars -->
+      <h2 class="text-center fw-bold mb-4">My Skills</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="d-flex justify-content-between mb-1">
+            <span class="fw-semibold">System Analysis &amp; SDLC</span>
+            <span class="text-muted">90%</span>
+          </div>
+          <div class="progress mb-4" style="height: 22px;">
+            <div class="progress-bar bg-primary" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">90%</div>
+          </div>
+
+          <div class="d-flex justify-content-between mb-1">
+            <span class="fw-semibold">Database Design &amp; ERDs</span>
+            <span class="text-muted">85%</span>
+          </div>
+          <div class="progress" style="height: 22px;">
+            <div class="progress-bar bg-warning text-dark" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">85%</div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="d-flex justify-content-between mb-1">
+            <span class="fw-semibold">HTML, CSS &amp; Bootstrap 5</span>
+            <span class="text-muted">85%</span>
+          </div>
+          <div class="progress mb-4" style="height: 22px;">
+            <div class="progress-bar bg-success" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">85%</div>
+          </div>
+
+          <div class="d-flex justify-content-between mb-1">
+            <span class="fw-semibold">Docker, Wireframing &amp; Git/GitHub</span>
+            <span class="text-muted">80%</span>
+          </div>
+          <div class="progress" style="height: 22px;">
+            <div class="progress-bar bg-danger" role="progressbar" style="width: 80%;" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">80%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4 mt-auto">
+    <div class="container">
+      <p class="mb-0">&copy; 2026 AbhiChandu. Built with Bootstrap 5.</p>
+    </div>
+  </footer>
+
+  <script src="https://jsdelivr.net"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
