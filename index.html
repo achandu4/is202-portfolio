@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Portfolio – Home</title>
-  <link href="https://jsdelivr.net" rel="stylesheet">
+  <title>MyPortfolio – Home</title>
+  <link href="https://cloudflare.com" rel="stylesheet">
+  <link href="https://cloudflare.com" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -19,25 +20,25 @@
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
           <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Me</a></li>
           <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Info</a></li>
         </ul>
       </div>
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <header class="hero-banner text-center">
-    <div class="container">
+  <!-- Blue Hero Banner -->
+  <header class="bg-primary text-white text-center py-5">
+    <div class="container py-4">
       <h1 class="display-4 fw-bold mb-3">Hi, I'm Abhi Chandu</h1>
-      <p class="lead text-muted mb-4">
-        A Business Technology Administration student and Systems Analyst passionate about problem-solving and technology.
-        <a href="about.html" class="text-decoration-none">Learn more about my approach</a>
+      <p class="lead mb-4">
+        A Business Technology Administration student at UMBC passionate about problem-solving and technology.
+        <a href="about.html" class="text-white text-decoration-underline">Learn more about my approach</a>
       </p>
       <div class="d-flex justify-content-center gap-3">
-        <a href="projects.html" class="btn btn-primary btn-lg">View My Projects</a>
-        <a href="contact.html" class="btn btn-outline-secondary btn-lg">Contact Me</a>
+        <a href="projects.html" class="btn btn-warning btn-lg fw-semibold">View My Projects</a>
+        <a href="contact.html" class="btn btn-outline-light btn-lg">Contact Me</a>
       </div>
     </div>
   </header>
@@ -48,35 +49,39 @@
       <div class="container">
         <h2 class="text-center fw-bold mb-5">What I Learned</h2>
         <div class="row g-4">
-          <div class="col-md-6 col-lg-3">
-            <div class="card h-100 shadow-sm">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm text-center p-3">
               <div class="card-body">
+                <i class="bi bi-diagram-3 text-primary fs-1 mb-3 d-block"></i>
                 <h5 class="card-title fw-bold">System Analysis &amp; SDLC</h5>
-                <p class="card-text text-muted">Understanding requirements, modeling systems with UML &amp; DFDs, and applying Agile SDLC workflows.</p>
+                <p class="card-text text-muted">Understanding requirements, modeling systems with UML &amp; DFDs, and identifying solutions across the SDLC.</p>
               </div>
             </div>
           </div>
-          <div class="col-md-6 col-lg-3">
-            <div class="card h-100 shadow-sm">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm text-center p-3">
               <div class="card-body">
+                <i class="bi bi-code-slash text-success fs-1 mb-3 d-block"></i>
                 <h5 class="card-title fw-bold">Web &amp; UI/UX Design</h5>
-                <p class="card-text text-muted">Wireframing accessible layouts and building responsive websites using HTML, CSS, and Bootstrap.</p>
+                <p class="card-text text-muted">Wireframing accessible layouts and building responsive websites using HTML, CSS, and Bootstrap 5.</p>
               </div>
             </div>
           </div>
-          <div class="col-md-6 col-lg-3">
-            <div class="card h-100 shadow-sm">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm text-center p-3">
               <div class="card-body">
-                <h5 class="card-title fw-bold">Databases &amp; Docker</h5>
-                <p class="card-text text-muted">Designing normalized relational databases (3NF) and containerizing applications with Docker.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3">
-            <div class="card h-100 shadow-sm">
-              <div class="card-body">
+                <i class="bi bi-people text-warning fs-1 mb-3 d-block"></i>
                 <h5 class="card-title fw-bold">Collaboration &amp; Git</h5>
                 <p class="card-text text-muted">Working in Agile Scrum teams using Git &amp; GitHub to analyze, design, and deliver real-world solutions.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm text-center p-3">
+              <div class="card-body">
+                <i class="bi bi-database text-info fs-1 mb-3 d-block"></i>
+                <h5 class="card-title fw-bold">Databases &amp; Docker</h5>
+                <p class="card-text text-muted">Designing normalized 3NF relational databases (ERDs) and packaging prototypes with Docker.</p>
               </div>
             </div>
           </div>
@@ -85,14 +90,11 @@
     </section>
 
     <!-- Bottom Call to Action Banner -->
-    <section class="cta-banner text-center">
+    <section class="bg-light border-top border-bottom text-center py-5">
       <div class="container">
-        <h3 class="fw-bold mb-2">Ready to see my work?</h3>
-        <p class="text-muted mb-4">Browse my projects or learn more about me below.</p>
-        <div class="d-flex justify-content-center gap-3">
-          <a href="about.html" class="btn btn-outline-dark">About Me</a>
-          <a href="projects.html" class="btn btn-primary">My Projects</a>
-        </div>
+        <h3 class="fw-bold mb-2">Want to know more about my background?</h3>
+        <p class="text-muted mb-4">Continue to the next page to learn more about me and my skills.</p>
+        <a href="about.html" class="btn btn-primary btn-lg">Learn More About the Creator &rarr;</a>
       </div>
     </section>
   </main>
@@ -104,7 +106,7 @@
     </div>
   </footer>
 
-  <script src="https://jsdelivr.net"></script>
+  <script src="https://cloudflare.com"></script>
   <script src="js/script.js"></script>
 </body>
 </html>
