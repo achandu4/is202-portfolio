@@ -1,0 +1,32 @@
+/* Custom Styles for IS 202 Portfolio */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+.hero-banner {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+  padding: 5rem 0;
+}
+
+.cta-banner {
+  background-color: #f8f9fa;
+  border-top: 1px solid #e9ecef;
+  border-bottom: 1px solid #e9ecef;
+  padding: 4rem 0;
+}
+
+.card {
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
